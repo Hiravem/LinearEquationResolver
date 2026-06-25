@@ -1,0 +1,14 @@
+E:\git\LinearEquationResolver\bin\Debug\net10.0\LinearEquationResolver.exe
+E:\git\LinearEquationResolver\bin\Debug\net10.0\LinearEquationResolver.deps.json
+E:\git\LinearEquationResolver\bin\Debug\net10.0\LinearEquationResolver.runtimeconfig.json
+E:\git\LinearEquationResolver\bin\Debug\net10.0\LinearEquationResolver.dll
+E:\git\LinearEquationResolver\bin\Debug\net10.0\LinearEquationResolver.pdb
+E:\git\LinearEquationResolver\obj\Debug\net10.0\LinearEquationResolver.GeneratedMSBuildEditorConfig.editorconfig
+E:\git\LinearEquationResolver\obj\Debug\net10.0\LinearEquationResolver.AssemblyInfoInputs.cache
+E:\git\LinearEquationResolver\obj\Debug\net10.0\LinearEquationResolver.AssemblyInfo.cs
+E:\git\LinearEquationResolver\obj\Debug\net10.0\LinearEquationResolver.csproj.CoreCompileInputs.cache
+E:\git\LinearEquationResolver\obj\Debug\net10.0\LinearEquationResolver.dll
+E:\git\LinearEquationResolver\obj\Debug\net10.0\refint\LinearEquationResolver.dll
+E:\git\LinearEquationResolver\obj\Debug\net10.0\LinearEquationResolver.pdb
+E:\git\LinearEquationResolver\obj\Debug\net10.0\LinearEquationResolver.genruntimeconfig.cache
+E:\git\LinearEquationResolver\obj\Debug\net10.0\ref\LinearEquationResolver.dll
